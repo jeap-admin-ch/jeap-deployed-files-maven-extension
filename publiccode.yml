@@ -1,8 +1,8 @@
 publiccodeYmlVersion: 0.4.0
 name: jeap-deployed-files-maven-extension
 applicationSuite: jEAP
-softwareVersion: 1.2.0
-releaseDate: 2026-12-01
+softwareVersion: 1.3.0
+releaseDate: 2026-12-03
 url: "https://github.com/jeap-admin-ch/jeap-deployed-files-maven-extension.git"
 landingURL: "https://github.com/jeap-admin-ch/jeap"
 platforms:
